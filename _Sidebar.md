@@ -4,10 +4,13 @@
   * **[Set-up](https://github.com/AppleGamer22/scr-web/wiki#set-up)**
 * **[Instagram Posts](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Posts)**
   * **[Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Posts#usage-responsibilities)**
+  * **[Before Usage](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Posts#before-usage)**
 * **[Instagram Highlights](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Highlights)**
   * **[Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Highlights#usage-responsibilities)**
+  * **[Before Usage](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Posts#before-usage)**
 * **[Instagram Stories](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Stories)**
   * **[Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Stories#usage-responsibilities)**
+  * **[Before Usage](https://github.com/AppleGamer22/scr-web/wiki/Instagram-Posts#before-usage)**
 * **[TikTok](https://github.com/AppleGamer22/scr-web/wiki/TikTok)**
   * **[Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/TikToK#usage-responsibilities)**
 * **[VSCO](https://github.com/AppleGamer22/scr-web/wiki/VSCO)**
