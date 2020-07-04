@@ -41,5 +41,5 @@
 ```
 2. Run `docker-compose up --build` in your command prompt.
 3. Load the web interface from [http://localhost:4200/](http://localhost:4200/).
-4. Sign-up with your social network credentials (To be stored in your MongoDB instance).
+4. Sign-up with your social network credentials.
 5. Sign-in with your social network credentials.
