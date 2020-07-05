@@ -1,4 +1,4 @@
-## Example `docker-compose.yml`
+## `docker-compose.yml`
 ```yml
   version: "3"
   services:
