@@ -1,40 +1,4 @@
-## Persistent Volumes
-### Database
-```yml
-apiVersion: v1
-kind: PersistentVolume
-metadata:
-  name: database-persistent-volume
-  labels:
-    type: local
-spec:
-  storageClassName: generic
-  capacity:
-    storage: 1Gi
-  accessModes:
-    - ReadWriteOnce
-  hostPath:
-    path: /data/db
-```
-### scr-web
-```yml
-apiVersion: v1
-kind: PersistentVolume
-metadata:
-  name: scr-web-persistent-volume
-  labels:
-    type: local
-spec:
-  storageClassName: generic
-  capacity:
-    storage: 1Gi
-  accessModes:
-    - ReadWriteOnce
-  hostPath:
-    path: /scr/users
-```
 ## Persistent Volume Claims
-### Database
 ```yml
 apiVersion: v1
 kind: PersistentVolumeClaim
@@ -43,13 +7,11 @@ metadata:
 spec:
   storageClassName: generic
   accessModes:
-  - ReadWriteOnce
+    - ReadWriteOnce
   resources:
     requests:
       storage: 500Mi
-```
-### scr-web
-```yml
+---
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
@@ -57,7 +19,7 @@ metadata:
 spec:
   storageClassName: generic
   accessModes:
-  - ReadWriteOnce
+    - ReadWriteOnce
   resources:
     requests:
       storage: 500Mi
@@ -103,4 +65,19 @@ spec:
         persistentVolumeClaim:
           claimName: database-persistent-volume-claim
       restartPolicy: Always
+```
+## Service
+```yml
+apiVersion: v1
+kind: Service
+metadata:
+  name: database-service
+spec:
+  ports:
+  - name: "27017"
+    port: 27017
+    targetPort: 27017
+  - name: "4100"
+    port: 4100
+    targetPort: 4100
 ```
