@@ -1,3 +1,4 @@
+## Example `docker-compose.yml`
 ```yml
   version: "3"
   services:
@@ -8,8 +9,6 @@
       JWT_SECRET: <some_private_key>
       ports:
         - 4100:4100
-        - 4200:4200
-        - 7777:7777
       volumes:
         - ./some_local_directory:/scr/users
     database:
@@ -21,3 +20,10 @@
       ports:
         - 27017:27017
 ```
+* For [applegamer22/scr-web](https://hub.docker.com/r/applegamer22/scr-web):
+  * A JWT_SECRET environment variable
+  * A host port routed to container port 4100
+  * A host directory volumed to container directory `/scr/users`.
+* For [MongoDB](https://hub.docker.com/_/mongo):
+  * A host port routed to container port 27017
+  * A host directory volumed to container directory `/data/db`.
