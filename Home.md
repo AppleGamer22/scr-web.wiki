@@ -35,7 +35,7 @@
       image: mongo:4.2.0
       restart: always
       volumes:
-        - ./database:/data/db
+        - ./database_directory:/data/db
       ports:
         - 27017:27017
 ```
