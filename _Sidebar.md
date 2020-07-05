@@ -18,7 +18,7 @@
 * **[Docker Compose](https://github.com/AppleGamer22/scr-web/wiki/Docker-Compose)**
   * **[docker-compose.yml](https://github.com/AppleGamer22/scr-web/wiki/Docker-Compose#docker-composeyml)**
 * **[Kubernetes](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes)**
-  * **[Persistent Volume Claims](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#persistent-volumes)**
+  * **[Persistent Volumes](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#persistent-volumes)**
   * **[Persistent Volume Claims](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#persistent-volume-claims)**
   * **[Deployment](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#deployment)**
   * **[Service](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#service)**
