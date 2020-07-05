@@ -84,7 +84,7 @@ spec:
       - name: scr-web
         image: applegamer22/scr-web:<version>
         env:
-        - name: DJWT_SECRET
+        - name: JWT_SECRET
           value: <some_private_key>
         ports:
         - containerPort: 4100
