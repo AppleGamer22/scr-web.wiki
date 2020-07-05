@@ -33,7 +33,7 @@ spec:
   hostPath:
     path: /scr/users
 ```
-## Persistent Volumes Claims
+## Persistent Volume Claims
 ### Database
 ```yml
 apiVersion: v1
