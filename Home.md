@@ -23,7 +23,7 @@
       container_name: scr
       image: applegamer22/scr-web:<version>
       environment:
-      JWT_SECRET: <some_private_key>
+        JWT_SECRET: <some_private_key>
       ports:
         - 4100:4100
       volumes:
