@@ -1,4 +1,12 @@
 ## Linux
+### Chromium
+### Firefox
 ## macOS/iOS
+### Chromium
+### Firefox
+### Safari
 ## Android
+### Chromium
 ## Windows
+### Chromium
+### Firefox
