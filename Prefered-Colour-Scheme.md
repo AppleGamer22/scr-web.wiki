@@ -13,7 +13,9 @@ In order to enable dark colour scheme, add the following flags to `~/.config/chr
   * Light: Use the light appearance.
   * Dark: Use the dark appearance.
   * Auto: Automatically use the light appearance during the day, and the dark appearance at night.
-## Windows
+## [Windows](https://support.microsoft.com/help/17144/windows-10-change-desktop-background)
+1. Select the Start button, then select Settings > Personalization.
+2. Select Light or Dark.
 ## [Android](https://support.google.com/accessibility/android/answer/6151800)
 1. Open your device's Settings app.
 2. Tap Accessibility.
