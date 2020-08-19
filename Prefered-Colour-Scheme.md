@@ -6,7 +6,19 @@ In order to enable dark colour scheme, add the following flags to `~/.config/chr
 --force-dark-mode
 ```
 ### Firefox
-## macOS
+## [macOS](https://support.apple.com/HT208976)
+1. Choose :apple: > System Preferences
+2. Click General
+3. Select one of the Appearance options at the top of the window.
+  * Light: Use the light appearance.
+  * Dark: Use the dark appearance.
+  * Auto: Automatically use the light appearance during the day, and the dark appearance at night.
 ## Windows
-## Android
-## iOS
+## [Android](https://support.google.com/accessibility/android/answer/6151800)
+1. Open your device's Settings app.
+2. Tap Accessibility.
+3. Under Display, turn on Dark theme.
+## [iOS](https://support.apple.com/HT210332)
+1. Go to Settings > Display & Brightness.
+  * Select Dark to toggle dark colour scheme.
+  * Select Light to toggle light colour scheme.
