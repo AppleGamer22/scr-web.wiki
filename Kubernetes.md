@@ -54,8 +54,35 @@ spec:
   * A DATABASE_URL for the MongoDB URL of the `docker-compose` environment (`mongodb://database-service:27017/scr` for example mentioned above)
   * A host port routed to container port 4100
   * A host directory volumed to container directory `/scr/users`
-## Database Deployment & Service
+## Database Deployment, Service & Storage
 ```yml
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: database-volume
+  labels:
+    type: local
+spec:
+  storageClassName: standard
+  accessModes:
+    - ReadWriteMany
+  hostPath:
+    path: <some_local_directory>
+  capacity:
+    storage: 1Gi
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: database-volume-claim
+spec:
+  storageClassName: standard
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 2Gi
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
