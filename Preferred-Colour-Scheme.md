@@ -5,7 +5,9 @@ In order to enable dark colour scheme, add the following flags to `~/.config/chr
 --enable-features=WebUIDarkMode
 --force-dark-mode
 ```
-### Firefox
+### [Firefox](https://support.mozilla.org/en-US/kb/use-themes-change-look-of-firefox)
+1. Click the menu button, click Add-ons and select Themes.
+2. Enable your preferred theme.
 ## [macOS](https://support.apple.com/HT208976)
 1. Choose :apple: > System Preferences
 2. Click General
