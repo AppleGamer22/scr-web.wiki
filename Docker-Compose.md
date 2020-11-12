@@ -1,4 +1,5 @@
 ## `docker-compose.yml`
+Run `docker-compose up --build` with the following YAML file:
 ```yml
   version: "3"
   services:
@@ -22,8 +23,8 @@
         - 27017:27017
 ```
 * For [applegamer22/scr-web](https://hub.docker.com/r/applegamer22/scr-web):
-  * A JWT_SECRET environment variable
-  * A DATABASE_URL for the MongoDB URL of the `docker-compose` environment (`mongodb://database:27017/scr` for example mentioned above)
+  * A `JWT_SECRET` environment variable
+  * A `DATABASE_URL` for the MongoDB URL of the `docker-compose` environment (`mongodb://database:27017/scr` for example mentioned above)
   * A host port routed to container port 4100
   * A host directory volumed to container directory `/scr/users`
 * For [MongoDB](https://hub.docker.com/_/mongo):
