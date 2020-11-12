@@ -25,5 +25,5 @@
   * [docker-compose.yml](https://github.com/AppleGamer22/scr-web/wiki/docker-compose#Docker-Composeyml)
 * [Kubernetes](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes)
   * [scr-web Deployment & Service](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#scr-web-deployment--service)
-  * [Database Deployment, Service & Storage](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#database-deployment--service)
+  * [Database Deployment & Service](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#database-deployment--service)
   * [`minikube` set-up](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#minikube-set-up)
