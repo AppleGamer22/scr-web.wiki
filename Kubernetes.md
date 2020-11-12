@@ -56,33 +56,6 @@ spec:
   * A host directory volumed to container directory `/scr/users`
 ## Database Deployment, Service & Storage
 ```yml
-apiVersion: v1
-kind: PersistentVolume
-metadata:
-  name: database-volume
-  labels:
-    type: local
-spec:
-  storageClassName: standard
-  accessModes:
-    - ReadWriteMany
-  hostPath:
-    path: <some_local_directory>
-  capacity:
-    storage: 1Gi
----
-apiVersion: v1
-kind: PersistentVolumeClaim
-metadata:
-  name: database-volume-claim
-spec:
-  storageClassName: standard
-  accessModes:
-    - ReadWriteMany
-  resources:
-    requests:
-      storage: 2Gi
----
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -128,3 +101,9 @@ spec:
 * For [MongoDB](https://hub.docker.com/_/mongo):
   * A host port routed to container port 27017
   * A host directory volumed to container directory `/data/db`
+### `minikube` set-up
+The following command was used in order to mount the host's `/home` to Docker's `/hosthome`:
+```sh
+$ minikube start --mount --mount-string="/home:/hosthome"
+```
+As a result, if the host's `<database_directory>` and `<some_local_directory>` reside at `/home/user/Documents`, Docker's `<database_directory>` and `<some_local_directory>` will reside at `/hosthome/user/Documents`.
