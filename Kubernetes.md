@@ -50,8 +50,8 @@ spec:
     name: scr-web
 ```
 * For [applegamer22/scr-web](https://hub.docker.com/r/applegamer22/scr-web):
-  * A JWT_SECRET environment variable
-  * A DATABASE_URL for the MongoDB URL of the `docker-compose` environment (`mongodb://database-service:27017/scr` for example mentioned above)
+  * A `JWT_SECRET` environment variable
+  * A `DATABASE_URL` for the MongoDB URL of the `docker-compose` environment (`mongodb://database-service:27017/scr` for example mentioned above)
   * A host port routed to container port 4100
   * A host directory volumed to container directory `/scr/users`
 ## Database Deployment, Service & Storage
