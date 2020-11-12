@@ -1,5 +1,4 @@
-## `docker-compose.yml`
-Run `docker-compose up --build` with the following YAML file:
+## [`docker-compose.yml`](https://docs.docker.com/compose/compose-file/)
 ```yml
   version: "3"
   services:
