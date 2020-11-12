@@ -1,6 +1,8 @@
 ## Linux
 ### Chromium-based
-In order to enable dark colour scheme, add the following flags to `~/.config/chrome-flags.conf`:
+In order to enable dark colour scheme, add the following flags to the configuration file:
+* Chrome's `~/.config/chrome-flags.conf`
+* Chromium's `~/.config/chromium-flags.conf`
 ```
 --enable-features=WebUIDarkMode
 --force-dark-mode
