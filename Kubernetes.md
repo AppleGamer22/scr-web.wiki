@@ -1,4 +1,4 @@
-## scr-web Deployment & Service
+## scr-web [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) & [Service](https://kubernetes.io/docs/concepts/services-networking/service/)
 ```yml
 apiVersion: apps/v1
 kind: Deployment
@@ -54,7 +54,7 @@ spec:
   * A `DATABASE_URL` for the MongoDB URL of the `docker-compose` environment (`mongodb://database-service:27017/scr` for example mentioned above)
   * A host port routed to container port 4100
   * A host directory volumed to container directory `/scr/users`
-## Database Deployment, Service & Storage
+## Database [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) & [Service](https://kubernetes.io/docs/concepts/services-networking/service/)
 ```yml
 apiVersion: apps/v1
 kind: Deployment
