@@ -21,7 +21,7 @@
   * [Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/TikToK#usage-responsibilities)
 * [VSCO](https://github.com/AppleGamer22/scr-web/wiki/VSCO)
   * [Usage Responsibilities](https://github.com/AppleGamer22/scr-web/wiki/VSCO#usage-responsibilities)
-* [`docker-compose`](https://github.com/AppleGamer22/scr-web/wiki/Docker-Compose)
+* [`docker-compose`](https://github.com/AppleGamer22/scr-web/wiki/docker-compose)
   * [docker-compose.yml](https://github.com/AppleGamer22/scr-web/wiki/docker-compose#docker-composeyml)
 * [Kubernetes](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes)
   * [scr-web Deployment & Service](https://github.com/AppleGamer22/scr-web/wiki/Kubernetes#scr-web-deployment--service)
