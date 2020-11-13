@@ -102,8 +102,6 @@ spec:
   * A host port routed to container port 27017
   * A host directory volumed to container directory `/data/db`
 ### `minikube` set-up
-The following command was used in order to mount the host's `/home` to Docker's `/hosthome`:
-```sh
-$ minikube start --mount --mount-string="/home:/hosthome"
-```
-As a result, if the host's `<database_directory>` and `<some_local_directory>` reside at `/home/user/Documents`, Docker's `<database_directory>` and `<some_local_directory>` will reside at `/hosthome/user/Documents`.
+1. Run `sudo chown -R 999:999 <database_directory>` to make sure MongoDB (user `999`) has the permissions to access your `<database_directory>`.
+2. Run `minikube start --mount --mount-string="/home:/hosthome"` in order to mount the host's `/home` to Docker's `/hosthome`.
+    * As a result, if the host's `<database_directory>` and `<some_local_directory>` reside at `/home/user/Documents`, Docker's `<database_directory>` and `<some_local_directory>` will reside at `/hosthome/user/Documents`.
