@@ -16,6 +16,6 @@
 3. signs-in to Instagram through Puppeteer.
     * If sign-in ended successfully, an HTTP JSON response of `{toke: String}` is returned with JSON Web Token (JWT).
 ### [PATCH `api/sign_out/instagram`](https://github.com/AppleGamer22/scr-web/blob/Omri/apps/server/src/app/auth/auth.controller.ts#L55)
-1. Accepts HTTP header with JWT i the Authorisation field,
+1. Accepts HTTP header with JWT in the Authorisation field,
 2. signs-out to Instagram through Puppeteer.
     * If sign-out ended successfully, an HTTP JSON response of `{status: false}` is returned.
