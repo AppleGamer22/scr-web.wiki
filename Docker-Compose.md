@@ -12,6 +12,7 @@
         - 4100:4100
       volumes:
         - ./some_local_directory:/scr/users
+        - ./<some_local_directory>:/scr/storage
     database:
       container_name: database
       image: mongo:4.2.0
