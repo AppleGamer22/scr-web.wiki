@@ -21,6 +21,8 @@ spec:
           volumeMounts:
             - mountPath: /scr/users
               name: scr-web-data
+            - mountPath: /scr/storage
+              name: scr-web-storage
           image: applegamer22/scr-web:<version>
           env:
             - name: JWT_SECRET
@@ -33,7 +35,9 @@ spec:
         - name: scr-web-data
           hostPath:
             path: <some_local_directory>
-      restartPolicy: Always
+        - name: scr-web-storage
+          hostPath:
+            path: <some_local_directory>
 ---
 apiVersion: v1
 kind: Service
@@ -53,7 +57,8 @@ spec:
   * A `JWT_SECRET` environment variable
   * A `DATABASE_URL` for the MongoDB URL of the `docker-compose` environment (`mongodb://database-service:27017/scr` for example mentioned above)
   * A host port routed to container port 4100
-  * A host directory volumed to container directory `/scr/users`
+  * A host directory for users' Chrome data volumed to container directory `/scr/users`
+  * A host directory for users' file storage volumed to container directory `/scr/storage`
 ## Database [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) & [Service](https://kubernetes.io/docs/concepts/services-networking/service/)
 ```yml
 apiVersion: apps/v1
