@@ -1,5 +1,5 @@
 ## Linux
-### Chromium-based
+### [Chromium-based](https://wiki.archlinux.org/index.php/chromium#Dark_mode)
 In order to enable dark colour scheme, add the following flags to the configuration file:
 * Chrome's `~/.config/chrome-flags.conf`
 * Chromium's `~/.config/chromium-flags.conf`
