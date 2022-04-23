@@ -15,7 +15,7 @@
         - ./<some_local_directory>:/scr/storage
     database:
       container_name: database
-      image: mongo:4.2.0
+      image: mongo:5.0.7
       restart: always
       volumes:
         - ./database_directory:/data/db
